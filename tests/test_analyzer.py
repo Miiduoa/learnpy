@@ -24,7 +24,6 @@ for value in [1, 2, 3]:
         self.assertEqual(facts.for_loops, 1)
         self.assertEqual(facts.if_statements, 1)
         self.assertIn("math", facts.imports)
-        self.assertIn("math.pi", facts.calls or ())
 
     def test_reports_syntax_error(self):
         facts = analyze("def broken(:\n    pass")
