@@ -1,0 +1,9 @@
+{
+  "required_functions": {
+    "summarize": ["values"]
+  },
+  "requires": ["for_loop", "if"],
+  "forbidden_calls": ["eval", "exec"],
+  "forbidden_imports": ["os", "subprocess"],
+  "max_top_level_statements": 2
+}

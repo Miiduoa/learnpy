@@ -1,0 +1,7 @@
+[project]
+name = "learnpy-practice-judge"
+version = "1.0.0"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
